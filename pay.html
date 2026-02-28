@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UltraMsg - Payment</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pay.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="https://ultramsg.com/assets/img/logo/logo-white.png"
+                onerror="this.outerHTML='<div class=\'logo-text\'><span class=\'logo-icon\'>⚡</span>ultramsg</div>'"
+                alt="UltraMsg" />
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Instances</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-book"></i>
+                        <span>API Docs</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">TOOLS</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-file-code"></i>
+                        <span>File to Base64</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-address-card"></i>
+                        <span>VCard generator</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">TUTORIALS</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Articles</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>Youtube</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">SUPPORT</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Changelog</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span>FAQ</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact US</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- WhatsApp chat bubble -->
+        <div class="whatsapp-chat">
+            <div class="wa-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="wa-bubble">
+                <span class="wa-dot"></span>
+                Hello, how can I help you ?
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Navbar -->
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="topbar-right">
+                <div class="language-selector">
+                    <img src="https://flagcdn.com/20x15/gb.png" alt="English" />
+                    <span>English</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Truk+Mitra&background=f4a261&color=fff&size=36"
+                            alt="Truk Mitra" />
+                    </div>
+                    <span>Truk Mitra</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Pricing Content -->
+        <main class="page-content pricing-page">
+            <div class="pricing-grid">
+
+                <!-- Monthly Package -->
+                <div class="pricing-card monthly">
+                    <div class="plan-name">Monthly Package</div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">39</span>
+                        <span class="period">/Month</span>
+                    </div>
+                    <div class="plan-currency-label">U.S. Dollar</div>
+                    <ul class="plan-features">
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Valid for 30 days
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            <a href="#">No cost per message</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Receive messages via Webhook
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Send Media / documents
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            webhook support
+                        </li>
+                    </ul>
+                    <button class="btn-subscribe"
+                        onclick="redirectWithLoader('checkout.html?plan=monthly')">SUBSCRIBE</button>
+                </div>
+
+                <!-- Annual Package -->
+                <div class="pricing-card annual">
+                    <div class="popular-ribbon">MOST POPULAR</div>
+                    <div class="plan-name">Annual Package</div>
+                    <div class="free-months-badge">2 months free</div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">390</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <div class="plan-currency-label">U.S. Dollar</div>
+                    <ul class="plan-features">
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Valid for 365 days
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            No cost per message
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Receive messages via Webhook
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            Send Media / documents
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check feature-icon"></i>
+                            webhook support
+                        </li>
+                    </ul>
+                    <button class="btn-subscribe annual-subscribe"
+                        onclick="redirectWithLoader('checkout.html?plan=annual')">SUBSCRIBE</button>
+                </div>
+
+            </div>
+
+            <!-- Support note -->
+            <p class="support-note">
+                If you have any problems with your payment please
+                <a href="#">contact support</a>
+            </p>
+        </main>
+    </div>
+
+    <script src="loader.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

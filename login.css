@@ -1,0 +1,290 @@
+/* ===== RESET ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Close to typical auth forms */
+    background: #36444b;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #2b88d8;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== CONTAINER ===== */
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card {
+    background: #fff;
+    border-radius: 4px;
+    padding: 40px 32px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* ===== LOGO ===== */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 24px;
+}
+
+.logo-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 32px;
+}
+
+.logo-bars span {
+    display: block;
+    width: 5px;
+    background: #00b09b;
+    border-radius: 2px;
+}
+
+.logo-bars span:nth-child(1) {
+    height: 14px;
+}
+
+.logo-bars span:nth-child(2) {
+    height: 22px;
+}
+
+.logo-bars span:nth-child(3) {
+    height: 18px;
+}
+
+.logo-bars span:nth-child(4) {
+    height: 32px;
+}
+
+.brand-name {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    display: flex;
+}
+
+.brand-ultra {
+    color: #00b09b;
+    font-weight: 700;
+}
+
+.brand-msg {
+    color: #00b09b;
+    font-weight: 700;
+}
+
+/* ===== HEADER ===== */
+.login-header {
+    margin-bottom: 24px;
+}
+
+.login-header h1 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.login-header p {
+    font-size: 15px;
+    color: #777;
+}
+
+/* ===== FORM ===== */
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+/* Dropdown */
+.language-dropdown {
+    width: 100%;
+}
+
+.lang-btn {
+    width: 100%;
+    background: #fdfdfd;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.lang-btn:hover {
+    background: #f5f5f5;
+}
+
+.lang-flag {
+    width: 18px;
+    height: 13px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.lang-btn i {
+    font-size: 10px;
+    color: #888;
+    margin-left: 4px;
+}
+
+/* Inputs */
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fff;
+    overflow: hidden;
+    transition: border-color 0.2s;
+}
+
+.input-group:focus-within {
+    border-color: #2b88d8;
+}
+
+.input-icon {
+    width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    font-size: 14px;
+    background: #fff;
+}
+
+.input-group input {
+    flex: 1;
+    border: none;
+    padding: 12px 14px 12px 0;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    background: transparent;
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+/* Forgot Password */
+.forgot-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    margin-top: -6px;
+}
+
+.forgot-link {
+    font-size: 14px;
+    color: #2b88d8;
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    background: #2b88d8;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: #2273b9;
+}
+
+.btn-primary i {
+    font-size: 13px;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 24px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.divider span {
+    padding: 0 10px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    width: 100%;
+    background: #fff;
+    color: #333;
+    border: 1px solid #d0d0d0;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-bottom: 24px;
+}
+
+.btn-secondary:hover {
+    background: #f9f9f9;
+}
+
+/* Terms Text */
+.terms-text {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.5;
+    padding: 0 10px;
+}

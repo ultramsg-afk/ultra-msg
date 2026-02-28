@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UltraMsg - Checkout</title>
+    <link rel="stylesheet" href="checkout.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="checkout-wrapper">
+
+        <!-- LEFT PANEL: Order Summary -->
+        <div class="checkout-left">
+            <div class="left-inner">
+
+                <div class="brand-header">
+                    <a href="pay.html" class="back-link">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <div class="brand-logo">
+                        <span class="logo-bars">
+                            <span></span><span></span><span></span><span></span>
+                        </span>
+                        <span class="brand-name"><span class="brand-ultra">ultra</span><span
+                                class="brand-msg">msg</span></span>
+                    </div>
+                </div>
+
+                <div class="order-heading">
+                    <p class="subscribe-label">Subscribe to UltraMsg API</p>
+                    <div class="order-price">
+                        <span class="price-currency">US$<span class="price-amount" id="planAmount">39.00</span></span>
+                        <span class="price-period">per<br />month</span>
+                    </div>
+                </div>
+
+                <div class="order-item">
+                    <div class="order-item-left">
+                        <div class="order-item-icon">
+                            <i class="fa-solid fa-chart-bar"></i>
+                        </div>
+                        <div class="order-item-info">
+                            <p class="order-item-name">UltraMsg API</p>
+                            <p class="order-item-billing" id="billingCycle">Billed monthly</p>
+                        </div>
+                    </div>
+                    <div class="order-item-price" id="itemPrice">US$39.00</div>
+                </div>
+
+                <div class="order-divider"></div>
+
+                <div class="order-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">US$39.00</span>
+                </div>
+
+                <div class="promo-row">
+                    <button class="btn-promo" id="promoToggle">Add promotion code</button>
+                </div>
+
+                <div class="promo-input-row" id="promoInputRow" style="display:none;">
+                    <input type="text" class="promo-input" placeholder="Promotion code" id="promoInput" />
+                    <button class="btn-apply-promo">Apply</button>
+                </div>
+
+                <div class="order-divider"></div>
+
+                <div class="order-row total-row">
+                    <span>Total due today</span>
+                    <span id="totalDue">US$39.00</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL: Payment Form -->
+        <div class="checkout-right">
+            <div class="right-inner">
+
+                <!-- Pay with Link -->
+
+
+
+
+                <!-- Contact Info -->
+                <div class="form-section">
+                    <h3 class="form-section-title">Contact information</h3>
+                    <div class="input-group">
+                        <label class="input-label">Email</label>
+                        <input type="email" class="form-input" value="trukmitra@gmail.com" id="emailInput" />
+                    </div>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="form-section">
+                    <h3 class="form-section-title">Payment method</h3>
+
+                    <div class="payment-tabs">
+                        <button class="payment-tab active" id="cardTab">
+                            <i class="fa-solid fa-credit-card"></i> Card
+                        </button>
+                    </div>
+
+                    <div class="card-form">
+                        <div class="form-section-title card-info-label">Card information</div>
+
+                        <div class="input-group card-number-group">
+                            <input type="text" class="form-input" placeholder="1234 1234 1234 1234" id="cardNumber"
+                                maxlength="19" />
+                            <div class="card-icons">
+                                <img src="" />
+                                <img src="" class="card-brand-icon mc" />
+                            </div>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-group half">
+                                <input type="text" class="form-input" placeholder="MM / YY" id="cardExpiry"
+                                    maxlength="7" />
+                            </div>
+                            <div class="input-group half cvc-group">
+                                <input type="text" class="form-input" placeholder="CVC" id="cardCvc" maxlength="4" />
+                                <i class="fa-regular fa-credit-card cvc-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="text" class="form-input" placeholder="Full name on card" id="cardName" />
+                            <label class="input-label-float">Cardholder name</label>
+                        </div>
+
+                        <div class="input-group">
+                            <label class="input-label select-label">Country or region</label>
+                            <select class="form-input form-select" id="country">
+                                <option value="IN" selected>India</option>
+                                <option value="US">United States</option>
+                                <option value="GB">United Kingdom</option>
+                                <option value="AU">Australia</option>
+                                <option value="CA">Canada</option>
+                                <option value="SG">Singapore</option>
+                                <option value="AE">United Arab Emirates</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subscribe Button -->
+                <button class="btn-subscribe-final" id="subscribeBtn">Subscribe</button>
+
+                <p class="terms-note">
+                    By subscribing, you authorise SWIFT TECH TRADING LLC to charge you according to the terms until you
+                    cancel.
+                </p>
+
+                <div class="stripe-footer">
+                    <a href="#" class="stripe-link">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Stripe_Logo%2C_revised_2016.svg"
+                            alt="Stripe" class="stripe-logo" />
+                        Powered by Stripe
+                    </a>
+                    <span class="footer-sep">·</span>
+                    <a href="#" class="stripe-link">Terms</a>
+                    <span class="footer-sep">·</span>
+                    <a href="#" class="stripe-link">Privacy</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div class="modal-overlay" id="errorModal" style="display:none;">
+        <div class="modal-box">
+            <div class="modal-icon" style="color: #e74c3c;"><i class="fa-solid fa-circle-xmark"></i></div>
+            <h2>Payment Declined</h2>
+            <p>This card does not accept this transaction. Please use a different payment method.</p>
+            <button class="modal-btn" style="background: #e74c3c; box-shadow: 0 4px 14px rgba(231,76,60,0.35);"
+                onclick="document.getElementById('errorModal').style.display='none'">Try Again</button>
+        </div>
+    </div>
+
+    <script src="loader.js"></script>
+    <script>
+        // Read plan from URL params
+        const params = new URLSearchParams(window.location.search);
+        const plan = params.get('plan') || 'monthly';
+        const amount = plan === 'annual' ? '390.00' : '39.00';
+        const cycle = plan === 'annual' ? 'Billed annually' : 'Billed monthly';
+        const periodLabel = plan === 'annual' ? 'per<br/>year' : 'per<br/>month';
+
+        document.getElementById('planAmount').textContent = amount;
+        document.getElementById('billingCycle').textContent = cycle;
+        document.getElementById('itemPrice').textContent = `US$${amount}`;
+        document.getElementById('subtotal').textContent = `US$${amount}`;
+        document.getElementById('totalDue').textContent = `US$${amount}`;
+        document.querySelector('.price-period').innerHTML = periodLabel;
+
+        // Promo toggle
+        document.getElementById('promoToggle').addEventListener('click', () => {
+            const row = document.getElementById('promoInputRow');
+            row.style.display = row.style.display === 'none' ? 'flex' : 'none';
+        });
+
+        // Card number formatting
+        document.getElementById('cardNumber').addEventListener('input', function () {
+            let v = this.value.replace(/\D/g, '').substring(0, 16);
+            this.value = v.replace(/(.{4})/g, '$1 ').trim();
+        });
+
+        // Expiry formatting
+        document.getElementById('cardExpiry').addEventListener('input', function () {
+            let v = this.value.replace(/\D/g, '').substring(0, 4);
+            if (v.length >= 3) v = v.substring(0, 2) + ' / ' + v.substring(2);
+            this.value = v;
+        });
+
+        // Subscribe click
+        document.getElementById('subscribeBtn').addEventListener('click', () => {
+            const card = document.getElementById('cardNumber').value.trim();
+            const expiry = document.getElementById('cardExpiry').value.trim();
+            const cvc = document.getElementById('cardCvc').value.trim();
+            const name = document.getElementById('cardName').value.trim();
+
+            if (!card || !expiry || !cvc || !name) {
+                alert('Please fill in all card details.');
+                return;
+            }
+
+            document.getElementById('errorModal').style.display = 'flex';
+        });
+    </script>
+</body>
+
+</html>

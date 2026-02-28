@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraMsg - Sign In</title>
+    <link href="https://fonts.googleapis.com/css2?family=Salesforce+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="login.css" />
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card">
+
+            <!-- Logo -->
+            <div class="logo-container">
+                <span class="logo-bars">
+                    <span></span><span></span><span></span><span></span>
+                </span>
+                <span class="brand-name"><span class="brand-ultra">ultra</span><span class="brand-msg">msg</span></span>
+            </div>
+
+            <!-- Header -->
+            <div class="login-header">
+                <h1>Welcome</h1>
+                <p>Sign in to your account</p>
+            </div>
+
+            <!-- Form -->
+            <form id="loginForm" class="login-form">
+
+                <!-- Language Selector -->
+                <div class="language-dropdown form-group">
+                    <button type="button" class="lang-btn">
+                        <img src="https://flagcdn.com/w20/gb.png" alt="English" class="lang-flag" />
+                        <span>English</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <!-- Email Input -->
+                <div class="input-group form-group">
+                    <span class="input-icon"><i class="fa-solid fa-user"></i></span>
+                    <input type="email" placeholder="Email" required />
+                </div>
+
+                <!-- Password Input -->
+                <div class="input-group form-group">
+                    <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+                    <input type="password" placeholder="Password" required />
+                </div>
+
+                <!-- Forgot Password -->
+                <div class="forgot-wrapper">
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <!-- Sign In Button -->
+                <button type="submit" class="btn-primary">
+                    Sign in <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </button>
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span>Don't have an account?</span>
+                </div>
+
+                <!-- Sign Up Button -->
+                <button type="button" class="btn-secondary">Sign up</button>
+
+                <!-- Terms -->
+                <div class="terms-text">
+                    By continuing, you're confirming that you've read our <a href="#">Terms & Conditions</a> and <a
+                        href="#">Privacy Policy</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Global Loader -->
+    <script src="loader.js"></script>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (window.redirectWithLoader) {
+                window.redirectWithLoader('dashboard.html');
+            } else {
+                window.location.href = 'dashboard.html';
+            }
+        });
+
+        document.querySelector('.btn-secondary').addEventListener('click', function () {
+            if (window.redirectWithLoader) {
+                window.redirectWithLoader('#');
+            }
+        });
+    </script>
+</body>
+
+</html>

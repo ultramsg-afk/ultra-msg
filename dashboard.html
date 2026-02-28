@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UltraMsg - Instances</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="https://ultramsg.com/assets/img/logo/logo-white.png"
+                onerror="this.outerHTML='<div class=\'logo-text\'><span class=\'logo-icon\'>⚡</span>ultramsg</div>'"
+                alt="UltraMsg" />
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Instances</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-book"></i>
+                        <span>API Docs</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">TOOLS</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-file-code"></i>
+                        <span>File to Base64</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-address-card"></i>
+                        <span>VCard generator</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">TUTORIALS</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Articles</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>Youtube</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-section-label">SUPPORT</div>
+            <ul>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Changelog</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span>FAQ</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact US</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- WhatsApp chat bubble -->
+        <div class="whatsapp-chat">
+            <div class="wa-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="wa-bubble">
+                <span class="wa-dot"></span>
+                Hello, how can I help you ?
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Navbar -->
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="topbar-right">
+                <div class="language-selector">
+                    <img src="https://flagcdn.com/20x15/gb.png" alt="English" />
+                    <span>English</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Truk+Mitra&background=f4a261&color=fff&size=36"
+                            alt="Truk Mitra" />
+                    </div>
+                    <span>Truk Mitra</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Page Content -->
+        <main class="page-content">
+            <div class="page-header">
+                <div class="page-title">
+                    <i class="fa-solid fa-circle-left back-icon"></i>
+                    <h1>Home - Instances</h1>
+                </div>
+                <button class="btn-add-instance">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Instance
+                </button>
+            </div>
+
+            <!-- Instances Table -->
+            <div class="instances-card">
+                <div class="card-header">
+                    <h2>Instances</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table class="instances-table">
+                        <thead>
+                            <tr>
+                                <th><i class="fa-solid fa-arrow-down-short-wide sort-icon"></i> Instance</th>
+                                <th><i class="fa-solid fa-arrow-down-short-wide sort-icon"></i> Create Date</th>
+                                <th><i class="fa-solid fa-arrow-down-short-wide sort-icon"></i> Expire Date</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="instance-row stopped">
+                                <td class="instance-cell">
+                                    <div class="instance-avatar">
+                                        <img src="https://ui-avatars.com/api/?name=I&background=888&color=fff&size=40&rounded=true"
+                                            alt="Instance" />
+                                    </div>
+                                    <a href="#" class="instance-id">#158563</a>
+                                    <button class="instance-terminal-btn"><i class="fa-solid fa-terminal"></i></button>
+                                </td>
+                                <td>2026-01-12</td>
+                                <td>2026-02-12</td>
+                                <td><span class="badge badge-stopped">Stopped</span></td>
+                                <td class="action-cell">
+                                    <button class="btn-pay"><i class="fa-solid fa-credit-card"></i> Pay</button>
+                                    <button class="btn-more"><i class="fa-solid fa-bars"></i></button>
+                                </td>
+                            </tr>
+                            <tr class="warning-row">
+                                <td colspan="5">
+                                    <div class="warning-message">
+                                        <i class="fa-solid fa-circle-exclamation"></i>
+                                        Your Instance has been Stopped due to non-payment. you can activate this
+                                        Instance by extending your
+                                        <a href="#" class="warning-link">subscription</a>.
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <p>© 2021 - 2026. <a href="https://ultramsg.com" target="_blank">UltraMsg.com</a></p>
+        </footer>
+    </div>
+
+    <script src="loader.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

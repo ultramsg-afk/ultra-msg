@@ -1,0 +1,264 @@
+/* ===== PRICING PAGE ===== */
+.pricing-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 28px;
+    min-height: calc(100vh - 56px);
+    background: #f5f6fa;
+}
+
+.pricing-grid {
+    display: flex;
+    gap: 26px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    max-width: 800px;
+    width: 100%;
+}
+
+/* ===== PRICING CARD ===== */
+.pricing-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px 30px 30px;
+    flex: 1;
+    min-width: 240px;
+    max-width: 310px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.pricing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* Monthly card */
+.pricing-card.monthly {
+    border: 1px solid #e8ecf0;
+}
+
+/* Annual card */
+.pricing-card.annual {
+    background: linear-gradient(160deg, #00b09b 0%, #00c9a7 60%, #00d4b0 100%);
+    border: none;
+    color: #fff;
+}
+
+/* Popular ribbon */
+.popular-ribbon {
+    position: absolute;
+    top: 18px;
+    right: -28px;
+    background: #fff;
+    color: #00b09b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 4px 36px;
+    transform: rotate(38deg);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    text-transform: uppercase;
+}
+
+/* Plan name */
+.plan-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 20px;
+}
+
+.annual .plan-name {
+    color: #fff;
+}
+
+/* 2 months free badge */
+.free-months-badge {
+    background: #27ae60;
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    display: inline-block;
+    letter-spacing: 0.3px;
+}
+
+/* Price */
+.plan-price {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2px;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.plan-price .currency {
+    font-size: 26px;
+    font-weight: 700;
+    color: #2d3436;
+    margin-top: 8px;
+}
+
+.annual .plan-price .currency {
+    color: #fff;
+}
+
+.plan-price .amount {
+    font-size: 56px;
+    font-weight: 700;
+    color: #2d3436;
+    line-height: 1;
+}
+
+.annual .plan-price .amount {
+    color: #fff;
+}
+
+.plan-price .period {
+    font-size: 14px;
+    font-weight: 500;
+    color: #636e7b;
+    align-self: flex-end;
+    margin-bottom: 10px;
+    margin-left: 2px;
+}
+
+.annual .plan-price .period {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Currency label */
+.plan-currency-label {
+    font-size: 12.5px;
+    color: #00b09b;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.annual .plan-currency-label {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Features list */
+.plan-features {
+    list-style: none;
+    width: 100%;
+    margin-bottom: 28px;
+    flex: 1;
+}
+
+.plan-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 9px 0;
+    font-size: 13px;
+    color: #444;
+    border-bottom: 1px solid #f0f2f5;
+    text-align: left;
+}
+
+.annual .plan-features li {
+    color: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.plan-features li:last-child {
+    border-bottom: none;
+}
+
+.plan-features a {
+    color: #00a693;
+    font-size: 13px;
+}
+
+.annual .plan-features a {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.feature-icon {
+    color: #00b09b;
+    font-size: 15px;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.annual .feature-icon {
+    color: #fff;
+}
+
+/* Subscribe button */
+.btn-subscribe {
+    width: 100%;
+    background: #00b09b;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 10px rgba(0, 176, 155, 0.35);
+}
+
+.btn-subscribe:hover {
+    background: #009882;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 16px rgba(0, 176, 155, 0.45);
+}
+
+.annual-subscribe {
+    background: #1a2035;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.annual-subscribe:hover {
+    background: #0f1627;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Support note */
+.support-note {
+    margin-top: 28px;
+    font-size: 12.5px;
+    color: #e74c3c;
+    text-align: center;
+}
+
+.support-note a {
+    color: #e74c3c;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.support-note a:hover {
+    color: #c0392b;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .pricing-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        max-width: 100%;
+        width: 100%;
+    }
+}
